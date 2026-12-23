@@ -1,0 +1,7 @@
+00-preparing-GenAI-exposure.R : 17 lines of the authors evaluated
+01-estimating_ISCO_averages.R : 144 lines of the authors evaluated
+countries with 4-digit means from public files: BEL CHL CZE ESP FRA POL SVK 
+02-knn-closest_match(ILO-exercise).R : 146 lines of the authors evaluated
+03-graphs.R : 76 lines of the authors evaluated
+03-graphs.R : 119 lines of the authors evaluated
+United States: donor FRA, exposed 34.6283 percent of employment

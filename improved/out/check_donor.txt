@@ -1,0 +1,8 @@
+region left out: none                         156 countries, 29 donors; nearest to the United States: FRA 12.764, BEL 12.871, POL 12.952
+region left out: East Asia & Pacific          156 countries, 29 donors; nearest to the United States: FRA 12.764, BEL 12.871, POL 12.952
+region left out: Europe & Central Asia        156 countries, 29 donors; nearest to the United States: FRA 12.573, BEL 12.682, POL 12.764
+region left out: Latin America & Caribbean    156 countries, 29 donors; nearest to the United States: FRA 12.764, BEL 12.871, CHL 12.901
+region left out: Middle East & North Africa   156 countries, 29 donors; nearest to the United States: FRA 12.764, BEL 12.871, POL 12.952
+region left out: North America                156 countries, 29 donors; nearest to the United States: FRA 2.629, BEL 3.108, POL 3.430
+region left out: South Asia                   156 countries, 29 donors; nearest to the United States: FRA 12.764, BEL 12.871, POL 12.952
+region left out: Sub-Saharan Africa           156 countries, 29 donors; nearest to the United States: FRA 12.764, BEL 12.871, POL 12.952
