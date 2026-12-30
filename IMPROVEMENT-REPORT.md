@@ -74,3 +74,7 @@ The run takes under a minute after the download of about 380 MB.
 - `improved/code/`: five scripts.
 - `improved/out/`: the table of 44 countries, the figure with those countries, the run log, the checks and the choices.
 - `improved/inputs/SOURCES.tsv`: addresses and sha256 of the files fetched. No data file is included.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 6 of 6, does not change.
