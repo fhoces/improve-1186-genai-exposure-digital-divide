@@ -5,8 +5,8 @@
 | Study | Disruption Without Dividend? How the Digital Divide and Task Differences Split GenAI's Global Impact |
 | Authors | Paweł Gmyrek, Mariana Viollaz and Hernan Winkler, 2026 |
 | Version used | ILO Working Paper 166, March 2026, https://www.ilo.org/sites/default/files/2026-03/wp166_web.pdf. Page numbers below are those of the PDF file |
-| Census score before | 4 of 7: the survey microdata behind Figure 1 are not in the package and are not public |
-| Census score after | 7 of 7: the authors' own lines run from public files and give the United States point of Figure 1; marks "our code" and "United States only" |
+| Census score before | 3 of 6: the survey microdata behind Figure 1 are not in the package and are not public |
+| Census score after | 6 of 6: the authors' own lines run from public files and give the United States point of Figure 1; marks "our code" and "United States only" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6 (code and checks) and a second agent, also Claude Opus 5.6 (second check), under the census project's improvement protocol |
 | Cost | 3.39 dollars at API list prices: 1.70 for the searches, the code and its checks and 1.69 for the second check and this repository |
