@@ -6,7 +6,7 @@
 | Authors | Paweł Gmyrek, Mariana Viollaz and Hernan Winkler, 2026 |
 | Version used | ILO Working Paper 166, March 2026, https://www.ilo.org/sites/default/files/2026-03/wp166_web.pdf. Page numbers below are those of the PDF file |
 | Census score before | 3 of 6: the survey microdata behind Figure 1 are not in the package and are not public |
-| Census score after | 6 of 6: the authors' own lines run from public files and give the United States point of Figure 1; marks "our code" and "United States only" |
+| Census score after | 5 of 6 since 31 December 2026: the exposure scores come finished from another study and enter as an input, which counts as processed data; level 6 needs raw data. Before that date: 6 of 6: the authors' own lines run from public files and give the United States point of Figure 1; marks "our code" and "United States only" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6 (code and checks) and a second agent, also Claude Opus 5.6 (second check), under the census project's improvement protocol |
 | Cost | 3.39 dollars at API list prices: 1.70 for the searches, the code and its checks and 1.69 for the second check and this repository |
@@ -78,3 +78,9 @@ The run takes under a minute after the download of about 380 MB.
 ## Note of 29 December 2026: the 10 percent match rule
 
 On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 6 of 6, does not change.
+
+## Note of 31 December 2026: the level of the study
+
+Some levels of the census changed on this date, after a second assessment of its studies. Nothing in the code or the results of this repository changed. The level with this improvement went from 6 to 5: the exposure scores come finished from another study and enter only as an input, which counts as processed data, and level 6 needs raw data. The survey and employment files are public. The exposure index is a finished result of an earlier paper (Gmyrek and others, 2025), as section 5 says, and enters only as an input.
+
+31 December 2026: as published 3 of 6, unchanged; with this improvement 6 to 5 of 6.
